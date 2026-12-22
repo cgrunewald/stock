@@ -130,16 +130,14 @@ building once restores the pin.
   histories, releases and visibility. Too much upheaval for 800 lines.
 - **Git submodules:** work, but add steps to every clone and pull.
 
-## Visibility must be settled first
+## Visibility
 
-This repo is private. Splice and Stet are public, so if they depend on it, nobody
-else can build them, and their GitHub Actions would need a token.
+This repo is public, under the MIT licence like the apps. It has to be: Splice
+and Stet are public, and nobody else could build them if they depended on a
+private repo.
 
-Make this repo public before either one adopts it. Some of the code comes from
-Spread, which is private, so that is your decision. What would move is plumbing
-and colours, not features. It also needs a licence; the apps use MIT.
-
-Smudge, Sheaf and Spread are private and can use it as it is.
+Some code will come from apps that are private. Move only plumbing and colours
+here, never features, and read each file for anything private before it lands.
 
 ## Steps
 
@@ -151,7 +149,7 @@ Smudge, Sheaf and Spread are private and can use it as it is.
 3. **`stock-appkit` and `stock-history`**, the same way.
 4. **Smudge and Sheaf start on these crates.** `stock-pen` is built here, with
    Smudge's second milestone.
-5. **Splice adopts them**, once the repo is public.
+5. **Splice adopts them.**
 6. **`stock-ui`** on gpui 0.3.0, shaped by what Smudge and Sheaf both need.
 
 Rule for adding more: two apps use it today, and it has stopped changing. Until
