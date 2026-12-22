@@ -4,7 +4,7 @@ Status: draft, 2026-12-22. Nothing is moved yet.
 
 ## Should we share code?
 
-Yes, but only a little: about 700 lines today. The value is less in the lines
+Yes, but only a little: about 800 lines today. The value is less in the lines
 saved than in two new apps, Smudge and Sheaf, that would otherwise start with a
 third and fourth copy of the same files.
 
@@ -119,7 +119,7 @@ building once restores the pin.
 - **crates.io:** makes every change a public release, and these crates are only
   useful to these apps. Possible later.
 - **One big repo for all apps:** the smoothest for Cargo, but it merges separate
-  histories, releases and visibility. Too much upheaval for 700 lines.
+  histories, releases and visibility. Too much upheaval for 800 lines.
 - **Git submodules:** work, but add steps to every clone and pull.
 
 ## Visibility must be settled first
@@ -135,7 +135,7 @@ Smudge, Sheaf and Spread are private and can use it as it is.
 
 ## Steps
 
-1. **`stock-ctl`**, moved from Spread with its tests. Settings an app supplies:
+1. **`stock-ctl`**, moved from Spread, with tests. Settings an app supplies:
    its name, file extension, and data folder. Add the streaming mode Smudge
    needs. Tag `v0.1.0`.
 2. **Spread adopts it** and deletes its copy. This proves the crate on a real app
