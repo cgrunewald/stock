@@ -41,9 +41,17 @@ Same-named files compared line by line, ignoring blank lines and app names.
 | Crate | Holds | Depends on gpui? |
 |---|---|---|
 | `stock-ctl` | Socket server and client, finding open windows, hang-ups, a command table that generates help and JSON schema | No |
-| `stock-appkit` | Sent clicks, window capture, trackpad, pen pressure and tilt | No |
+| `stock-appkit` | Sent clicks, window capture, trackpad | No |
+| `stock-pen` | Pen, finger and mouse samples with pressure and tilt, from AppKit and UIKit | No |
 | `stock-history` | Undo and redo over any document type | No |
 | `stock-ui` | Theme colours, buttons, icons, labels | Yes |
+
+`stock-pen` is new code for Smudge, on Mac, iPad and iPhone. Sheaf can use it for
+ink and signatures.
+
+**Later, from Stet:** its iPhone and iPad support, meaning the iCloud folder,
+pasteboard, app lifecycle and `bundle-ios.sh`. Smudge needs all of it. Move it
+once Smudge's own version shows which parts are general.
 
 **Later, once proven:** `stock-pixels`, the brush, blend and noise code. Spread's
 paint code works on one flat picture and Smudge's will work on tiles. Build it in
@@ -141,7 +149,8 @@ Smudge, Sheaf and Spread are private and can use it as it is.
 2. **Spread adopts it** and deletes its copy. This proves the crate on a real app
    before new ones rely on it.
 3. **`stock-appkit` and `stock-history`**, the same way.
-4. **Smudge and Sheaf start on these crates.**
+4. **Smudge and Sheaf start on these crates.** `stock-pen` is built here, with
+   Smudge's second milestone.
 5. **Splice adopts them**, once the repo is public.
 6. **`stock-ui`** on gpui 0.3.0, shaped by what Smudge and Sheaf both need.
 
